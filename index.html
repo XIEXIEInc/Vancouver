@@ -1,91 +1,516 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#172820" />
-  <meta name="description" content="温哥华.com — 面向企业董事长、集团高管、家族企业负责人、投资人与各界决策者的私人商务交流平台。" />
+  <meta name="description" content="温哥华.com — 美好祝愿，温暖相伴。" />
+
   <title>温哥华.com — Vancouver Private Circle</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500&display=swap" rel="stylesheet">
+
   <style>
-    :root{--ink:#20332d;--muted:#727b74;--paper:#f3f1ea;--line:rgba(32,51,45,.16);--gold:#b79a6a;--serif:"Noto Serif SC","Songti SC","STSong",serif;--sans:"DM Sans",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
-    .hero{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;background:#26342f url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=90') center 48%/cover no-repeat}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,17,15,.38),rgba(9,17,15,.20) 42%,rgba(9,17,15,.55))}.topbar{position:absolute;z-index:2;top:0;left:0;right:0;padding:30px 5.5vw;display:flex;align-items:center;justify-content:space-between}.brand{font-family:var(--serif);font-size:clamp(21px,2vw,29px);letter-spacing:.08em}.brand small{display:block;margin-top:5px;font:9px var(--sans);letter-spacing:.27em;opacity:.76}.top-note{font-size:10px;letter-spacing:.2em;opacity:.86}.hero-center{position:relative;z-index:1;text-align:center;padding:24px}.eyebrow{font-size:10px;letter-spacing:.42em;opacity:.85;margin-bottom:27px}h1{font:300 clamp(38px,6.1vw,78px)/1.5 var(--serif);letter-spacing:.16em;margin:0 0 24px .16em;text-shadow:0 2px 24px #0003}.hero-sub{font:300 clamp(13px,1.2vw,16px) var(--sans);letter-spacing:.2em;opacity:.9}.scroll-cue{position:absolute;z-index:2;bottom:34px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;font-size:9px;letter-spacing:.28em;opacity:.8}.scroll-cue:after{content:"";width:1px;height:37px;background:#ffffffb8}
-    .nav{position:sticky;top:0;z-index:10;height:68px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;background:#f3f1eaf5;backdrop-filter:blur(14px);border-bottom:1px solid #20332d1a}.nav-mark{font:16px var(--serif);letter-spacing:.12em}.nav-links{display:flex;gap:34px;font-size:10px;letter-spacing:.12em;color:#657169}.nav-links a:hover{color:#9a8057}
-    .section{padding:112px 8vw}.container{max-width:1120px;margin:0 auto}.gatherings{background:transparent;color:#f6f3eb}.intro{text-align:center}.kicker{color:#c7ad7e;font-size:10px;letter-spacing:.34em;text-transform:uppercase;margin-bottom:24px}.section h2{font:300 clamp(29px,4vw,46px)/1.65 var(--serif);letter-spacing:.08em;margin:0 0 28px}.lead{font:300 15px/2.2 var(--serif);letter-spacing:.035em;color:#faf8f1cc}.hairline{width:48px;height:1px;background:#bda477;margin:40px auto 0}.gathering-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 76px;margin:74px auto 0;max-width:1050px}.gathering{padding:33px 0 38px;border-top:1px solid #f6f3eb3d;display:grid;grid-template-columns:54px 1fr;gap:20px}.gathering .n{font:13px Georgia,serif;color:#c9b184;letter-spacing:.12em;padding-top:4px}.gathering h3{font:300 21px var(--serif);letter-spacing:.09em;margin:0 0 12px;color:#fff}.gathering p{font:14px/2.1 var(--serif);color:#faf8f1c7;margin:0}
-    .circle{background:transparent}.circle .kicker{color:#9b8058}.circle h2{color:var(--ink);line-height:1.5}.circle h2 strong,.booking h2 strong{font-weight:600}.circle .lead{color:#657169}.values{display:grid;grid-template-columns:repeat(3,1fr);max-width:1050px;margin:68px auto 0;border-top:1px solid #20332d33;border-bottom:1px solid #20332d33}.value{padding:38px 28px 42px;text-align:center}.value+.value{border-left:1px solid #20332d29}.num{display:inline;font:500 15px Georgia,serif;color:#8d744c;letter-spacing:.08em;margin-right:5px}.value h3{font:500 20px var(--serif);letter-spacing:.1em;margin:18px 0 0}.value p{font:15px/1.9 var(--serif);color:#657169;margin:13px 0 0}.booking{text-align:center;margin:64px auto 0}.booking-label{font-size:10px;letter-spacing:.32em;color:#9b8058;margin-bottom:20px}.booking h2{font:300 clamp(25px,3vw,36px)/1.6 var(--serif);letter-spacing:.06em;margin:0 0 14px}.booking-note{font:13px/2 var(--serif);color:#777f79;margin:18px 0 0}.button{display:inline-flex;align-items:center;justify-content:center;min-width:190px;padding:16px 28px;border:1px solid #203f35;background:#203f35;color:#f5f1e8;font-size:10px;letter-spacing:.18em;transition:.2s}.button:hover{background:#31584b;border-color:#31584b}
-    .section-transition{background:linear-gradient(180deg,#183f36 0%,#52766a 48%,#f3f1ea 100%)}
-    .founder{background:#ebe9e1;padding-top:94px;padding-bottom:100px}.founder-inner{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:center;min-height:270px;text-align:center}.founder-label{font-size:10px;letter-spacing:.3em;color:#9b8058}.founder h2{font:300 clamp(34px,5vw,54px) var(--serif);letter-spacing:.14em;margin:22px 0 9px}.founder-en{font:300 22px var(--sans);letter-spacing:.12em;color:#46554e}.founder-role{font-size:10px;letter-spacing:.15em;color:#727b74;margin-top:17px}footer{background:#172820;color:#f6f3eb99;padding:24px 7vw;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.08em}footer .foot-brand{color:#f6f3eb;font:14px var(--serif);letter-spacing:.12em}
-    @media(max-width:760px){.topbar{padding:23px 6vw}.top-note{font-size:9px;letter-spacing:.1em}.nav{height:auto;min-height:62px;padding:15px 6vw;align-items:flex-start;gap:14px}.nav-links{gap:14px;flex-wrap:wrap;justify-content:flex-end;font-size:9px}.section{padding:82px 7vw}.gathering-grid{grid-template-columns:1fr;gap:0;margin-top:50px}.gathering{padding:26px 0 29px}.values{grid-template-columns:1fr;margin-top:46px}.value{padding:27px 18px}.value+.value{border-left:0;border-top:1px solid #20332d29}.booking{margin-top:48px}.founder{padding:70px 7vw}.founder-inner{min-height:220px}footer{gap:10px;flex-wrap:wrap}}
+    :root {
+      --ink: #20332d;
+      --muted: #727b74;
+      --paper: #f3f1ea;
+      --line: rgba(32,51,45,.16);
+      --gold: #b79a6a;
+      --serif: "Noto Serif SC", "Songti SC", "STSong", serif;
+      --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: #fff;
+      background: #26342f url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=90') center 48%/cover no-repeat;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(9,17,15,.42),
+        rgba(9,17,15,.24) 42%,
+        rgba(9,17,15,.62)
+      );
+    }
+
+    .topbar {
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 30px 5.5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: clamp(21px,2vw,29px);
+      letter-spacing: .08em;
+      color: #ffffff;
+    }
+
+    .brand small {
+      display: block;
+      margin-top: 5px;
+      font: 9px var(--sans);
+      letter-spacing: .27em;
+      opacity: .76;
+      color: #ffffff;
+    }
+
+    /* HERO CONTENT */
+
+    .hero-center {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 24px;
+      width: 100%;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: .42em;
+      opacity: .85;
+      margin-bottom: 35px;
+    }
+
+    h1 {
+      font: 300 clamp(34px,5.5vw,68px)/1.8 var(--serif);
+      letter-spacing: .12em;
+      margin: 0 0 22px;
+      color: #ffffff;
+      text-shadow: 0 2px 24px #0005;
+    }
+
+    .wish {
+      font: 300 clamp(20px,3vw,34px)/1.8 var(--serif);
+      letter-spacing: .14em;
+      margin: 24px 0;
+      color: #ffffff;
+    }
+
+    /* NAMES: WHITE */
+
+    .wish-name {
+      color: #ffffff;
+    }
+
+    .wish-divider {
+      width: 56px;
+      height: 1px;
+      background: var(--gold);
+      margin: 35px auto;
+    }
+
+    .hero-sub {
+      font: 300 13px/2 var(--sans);
+      letter-spacing: .22em;
+      opacity: .85;
+      color: #f3f1ea;
+      margin-top: 32px;
+    }
+
+    .scroll-cue {
+      position: absolute;
+      z-index: 2;
+      bottom: 34px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      font-size: 9px;
+      letter-spacing: .28em;
+      opacity: .8;
+      color: #ffffff;
+    }
+
+    .scroll-cue:after {
+      content: "";
+      width: 1px;
+      height: 37px;
+      background: #ffffffb8;
+    }
+
+    /* WISH SECTION */
+
+    .section {
+      padding: 100px 8vw;
+      background: var(--paper);
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 0 auto;
+    }
+
+    .intro {
+      text-align: center;
+    }
+
+    .kicker {
+      color: #9b8058;
+      font-size: 10px;
+      letter-spacing: .34em;
+      margin-bottom: 24px;
+    }
+
+    .section h2 {
+      font: 300 clamp(28px,4vw,42px)/1.7 var(--serif);
+      letter-spacing: .1em;
+      margin: 0 0 24px;
+      color: var(--ink);
+    }
+
+    .lead {
+      font: 300 15px/2.2 var(--serif);
+      color: #657169;
+      letter-spacing: .05em;
+    }
+
+    .hairline {
+      width: 48px;
+      height: 1px;
+      background: var(--gold);
+      margin: 35px auto 0;
+    }
+
+    /* TWO WISH CARDS */
+
+    .wish-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 70px;
+      margin: 70px auto 0;
+    }
+
+    .wish-card {
+      padding: 45px 15px;
+      border-top: 1px solid #20332d33;
+      text-align: center;
+    }
+
+    .wish-card .number {
+      font: 13px Georgia, serif;
+      color: #9b8058;
+      letter-spacing: .2em;
+    }
+
+    .wish-card h3 {
+      font: 300 clamp(23px,3vw,32px) var(--serif);
+      letter-spacing: .12em;
+      margin: 28px 0 20px;
+      color: var(--ink);
+    }
+
+    .wish-card p {
+      font: 300 15px/2.2 var(--serif);
+      color: #657169;
+      margin: 0;
+      letter-spacing: .04em;
+    }
+
+    .wish-card .gold {
+      color: #9b8058;
+    }
+
+    /* CLOSING */
+
+    .closing {
+      text-align: center;
+      padding: 70px 20px 90px;
+      background: linear-gradient(
+        180deg,
+        #e9e6dc,
+        #f3f1ea
+      );
+    }
+
+    .closing p {
+      font: 300 17px/2 var(--serif);
+      letter-spacing: .12em;
+      color: #657169;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #172820;
+      color: #f6f3eb99;
+      padding: 24px 7vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      letter-spacing: .08em;
+    }
+
+    footer .foot-brand {
+      color: #f6f3eb;
+      font: 14px var(--serif);
+      letter-spacing: .12em;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:760px) {
+
+      .topbar {
+        padding: 23px 6vw;
+      }
+
+      .hero-center {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: clamp(29px,7vw,43px);
+        letter-spacing: .07em;
+      }
+
+      .wish {
+        font-size: clamp(19px,5vw,26px);
+        letter-spacing: .06em;
+      }
+
+      .section {
+        padding: 75px 7vw;
+      }
+
+      .wish-grid {
+        grid-template-columns: 1fr;
+        margin-top: 45px;
+      }
+
+      .wish-card {
+        padding: 38px 10px;
+      }
+
+      .closing {
+        padding: 55px 18px 65px;
+      }
+
+      footer {
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+    }
+
   </style>
 </head>
+
 <body>
+
   <main>
-<section class="hero" id="top" aria-label="温哥华.com">
-  <div class="topbar">
-    <a class="brand" href="#top">温哥华.com<small>VANCOUVER PRIVATE CIRCLE</small></a>
-  </div>
 
-  <div class="hero-center">
-    <h1>祝张铭轩<br>生日快乐<br>祝Rose、晓芬<br>阿姨归国顺遂</h1>
+    <!-- HERO -->
 
-    今晚相聚于小兰阿姨家<br>谨向小兰阿姨致以诚挚谢意
-      <br>感谢小兰阿姨盛情款待！<br>
-      <br>愿大家畅叙情谊，共度温馨愉快的美好时光！
-    </div>
-  </div>
+    <section class="hero" id="top" aria-label="温哥华.com">
 
+      <div class="topbar">
 
-<a class="scroll-cue" href="#gatherings" aria-label="祝福">美好祝愿 · 温暖相伴</a>
-</section>
-    </section>
-    <div class="section-transition">
-    <section class="section gatherings" id="gatherings">
-      <div class="container"><div class="intro"><h2>因相遇而珍贵<br>因情谊而温暖</h2><div class="hairline"></div></div>
-        <div class="gathering-grid">
-          <article class="gathering"><div class="n">01｜</div><div><h3>生日的喜悦</h3><p>祝张铭轩生日快乐！愿新的一岁充满欢笑与惊喜，眼里有光，心中有爱，所行皆坦途，所愿皆成真。</p></div></article>
-          <article class="gathering"><div class="n">02｜</div><div><h3>归途的牵挂</h3><p>祝Rose阿姨、晓芬阿姨回国一路平安。愿旅途顺遂，归家喜乐，所到之处皆有温暖，往后的日子平安喜乐，万事顺心。</p></div></article>
+        <a class="brand" href="#top">
+          温哥华.com
+          <small>VANCOUVER PRIVATE CIRCLE</small>
+        </a>
 
       </div>
+
+      <div class="hero-center">
+
+        <div class="eyebrow">
+          SINCERE WISHES · BEAUTIFUL MOMENTS
+        </div>
+
+        <h1>
+          美好祝愿<br>
+          温暖相伴
+        </h1>
+
+        <div class="wish">
+          祝<span class="wish-name">Lexie阿姨</span><br>
+          生日快乐好运来
+        </div>
+
+        <div class="wish-divider"></div>
+
+        <div class="wish">
+          祝<span class="wish-name">Natalie</span><br>
+          前程似锦步步高
+        </div>
+
+        <div class="hero-sub">
+          愿美好常伴左右 · 愿未来一路繁花
+        </div>
+
+      </div>
+
+      <a class="scroll-cue" href="#wishes">
+        BEST WISHES
+      </a>
+
     </section>
-<div class="gathering-grid" style="color: #000000;">
-  <article class="gathering">
-    <div class="n" style="color: #000000;"></div>
-    <div>
-      <h3 style="color: #000000;"> ♠️A 拔尖卓越</h3>
-      <p style="color: #000000;">愿你拥有追求卓越的才华与勇气，不断突破自我，在人生道路上展现自己的光芒。</p>
-    </div>
-  </article>
 
-  <article class="gathering">
-    <div class="n" style="color: #000000;"></div>
-    <div>
-      <h3 style="color: #000000;"> ♥️A 爱心常存</h3>
-      <p style="color: #000000;">愿你始终心怀善意，懂得关爱与感恩，以温暖待人，也让这个世界因你而更加美好。</p>
-    </div>
-  </article>
+    <!-- WISHES -->
 
-  <article class="gathering">
-    <div class="n" style="color: #000000;"></div>
-    <div>
-      <h3 style="color: #000000;"> ♣️A 苦尽甘来</h3>
-      <p style="color: #000000;">愿你拥有坚韧不拔的品格，不惧风雨，不畏艰难。梅花香自苦寒来，每一份坚持都有意义。</p>
-    </div>
-  </article>
+    <section class="section" id="wishes">
 
-  <article class="gathering">
-    <div class="n" style="color: #000000;"></div>
-    <div>
-      <h3 style="color: #000000;"> ♦️A 正直诚信</h3>
-      <p style="color: #000000;">愿你始终坚守原则，言而有信，行而端正。无论走得多远，都不忘初心，保持内心的坦荡。</p>
-    </div>
-  </article>
-</div>
+      <div class="container">
 
-    </div>
+        <div class="intro">
+
+          <div class="kicker">
+            WITH SINCERITY AND BLESSINGS
+          </div>
+
+          <h2>
+            岁月有礼<br>
+            未来可期
+          </h2>
+
+          <p class="lead">
+            每一份真诚的祝福，都是值得珍藏的美好。<br>
+            愿生活充满喜悦，愿前方始终繁花似锦。
+          </p>
+
+          <div class="hairline"></div>
+
+        </div>
+
+        <div class="wish-grid">
+
+          <!-- LEXIE -->
+
+          <article class="wish-card">
+
+            <div class="number">
+              01 / BIRTHDAY
+            </div>
+
+            <h3>
+              祝 Lexie 阿姨
+            </h3>
+
+            <h3 class="gold">
+              生日快乐好运来
+            </h3>
+
+            <p>
+              愿新的一岁，喜乐常伴，<br>
+              幸福安康，万事顺遂。<br>
+              愿每一天都有阳光与欢笑，<br>
+              好运相随，生活美满。
+            </p>
+
+          </article>
+
+          <!-- NATALIE -->
+
+          <article class="wish-card">
+
+            <div class="number">
+              02 / FUTURE
+            </div>
+
+            <h3>
+              祝 Natalie
+            </h3>
+
+            <h3 class="gold">
+              前程似锦步步高
+            </h3>
+
+            <p>
+              愿未来一路繁花，前程璀璨，<br>
+              心怀理想，勇敢向前。<br>
+              愿每一步都坚定有力，<br>
+              所行皆坦途，所愿皆实现。
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CLOSING -->
+
+    <section class="closing">
+
+      <p>
+        以真诚相待，以美好相祝
+      </p>
+
+      <p>
+        愿每一份祝福，都成为美好的记忆。
+      </p>
+
+    </section>
+
   </main>
-  <footer><span class="foot-brand">温哥华.com</span><span>VANCOUVER PRIVATE CIRCLE</span><span>创始人：王晟哲 · Ludwig Wang</span></footer>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <span class="foot-brand">
+      温哥华.com
+    </span>
+
+    <span>
+      VANCOUVER PRIVATE CIRCLE
+    </span>
+
+    <span>
+      创始人：王晟哲 · Ludwig Wang
+    </span>
+
+  </footer>
+
 </body>
 </html>
